@@ -3,82 +3,122 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
   <meta name="description" content="Privacy policy for DriveReady KSA, an independent Saudi driving theory study app." />
   <title>Privacy Policy · DriveReady KSA</title>
   <style>
     :root {
-      color-scheme: light dark;
-      --bg: #eef3fb;
-      --card: rgba(255, 255, 255, 0.82);
-      --text: #272b36;
+      --page: #f0f3f9;
+      --surface: #ffffff;
+      --text: #1c1c1e;
       --muted: #5f6675;
-      --line: rgba(28, 28, 30, 0.12);
+      --line: #dde3ee;
       --accent: #2f6fed;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0e1120;
-        --card: rgba(255, 255, 255, 0.06);
-        --text: #f2f3f7;
-        --muted: #b4b9c8;
-        --line: rgba(255, 255, 255, 0.14);
-      }
+      --accent-soft: #e8efff;
+      --heading: #14161c;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
+      font-size: 16px;
+      line-height: 1.65;
       color: var(--text);
-      background: linear-gradient(165deg, var(--bg), #e6e8f8 40%, #efe9f4);
+      background: var(--page);
       min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
     }
     .wrap {
-      max-width: 720px;
+      max-width: 680px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
+      padding: 2rem 1.25rem 3.5rem;
     }
     header {
-      margin-bottom: 2rem;
+      margin-bottom: 1.75rem;
+      padding: 1.5rem 1.35rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
     }
     h1 {
-      font-size: clamp(1.75rem, 4vw, 2.25rem);
-      font-weight: 600;
-      margin: 0 0 0.35rem;
+      font-size: clamp(1.5rem, 4vw, 1.85rem);
+      font-weight: 650;
+      margin: 0 0 0.25rem;
       letter-spacing: -0.02em;
+      color: var(--heading);
+    }
+  .tag {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 6px;
     }
     .sub {
       color: var(--muted);
       font-size: 0.95rem;
-      margin: 0;
+      margin: 0.35rem 0 0;
+    }
+    .updated {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin: 0.65rem 0 0;
     }
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 1.25rem;
-      padding: 1.5rem 1.35rem;
-      margin-bottom: 1rem;
-      backdrop-filter: blur(12px);
+      border-radius: 14px;
+      padding: 1.25rem 1.2rem;
+      margin-bottom: 0.75rem;
+    }
+    .card.ar {
+      background: #fafbfd;
     }
     h2 {
-      font-size: 1.1rem;
-      margin: 0 0 0.75rem;
+      font-size: 1.05rem;
+      font-weight: 650;
+      margin: 0 0 0.65rem;
+      color: var(--heading);
     }
     p, ul { margin: 0 0 0.75rem; }
-    ul { padding-left: 1.25rem; }
-    li { margin-bottom: 0.35rem; }
-    a { color: var(--accent); }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.4rem; }
+    li::marker { color: #8e94a6; }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover { color: #1e5ad4; }
+    code {
+      font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.12rem 0.35rem;
+      background: #f3f5f9;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      word-break: break-all;
+    }
+    strong { color: var(--heading); font-weight: 600; }
     .ar {
       direction: rtl;
       text-align: right;
       font-family: "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.75;
     }
     footer {
-      margin-top: 2rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
       font-size: 0.85rem;
       color: var(--muted);
+      text-align: center;
     }
-    .updated { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
   </style>
 </head>
 <body>
@@ -86,6 +126,7 @@
     <header>
       <h1>DriveReady KSA</h1>
       <p class="sub">Privacy policy</p>
+      <span class="tag">Legal</span>
       <p class="updated">Last updated: 20 December 2026</p>
     </header>
 
