@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Privacy policy for DriveReady KSA, an independent Saudi driving theory study app." />
+  <title>Privacy Policy · DriveReady KSA</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #eef3fb;
+      --card: rgba(255, 255, 255, 0.82);
+      --text: #272b36;
+      --muted: #5f6675;
+      --line: rgba(28, 28, 30, 0.12);
+      --accent: #2f6fed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1120;
+        --card: rgba(255, 255, 255, 0.06);
+        --text: #f2f3f7;
+        --muted: #b4b9c8;
+        --line: rgba(255, 255, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: linear-gradient(165deg, var(--bg), #e6e8f8 40%, #efe9f4);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      padding: 1.5rem 1.35rem;
+      margin-bottom: 1rem;
+      backdrop-filter: blur(12px);
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 0.75rem;
+    }
+    p, ul { margin: 0 0 0.75rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); }
+    .ar {
+      direction: rtl;
+      text-align: right;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .updated { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>DriveReady KSA</h1>
+      <p class="sub">Privacy policy</p>
+      <p class="updated">Last updated: 20 December 2026</p>
+    </header>
+
+    <section class="card ar" lang="ar">
+      <h2>ملخص</h2>
+      <p>
+        DriveReady KSA أداة دراسة مستقلة للاختبار النظري. لا نطلب حسابًا ولا نبيع بياناتك.
+        معظم المعلومات تبقى على جهازك. عند تنزيل حزمة الدراسة، يتصل التطبيق بخدمة استضافة المحتوى (Supabase) لتنزيل الملفات المنشورة فقط.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Who we are</h2>
+      <p>
+        DriveReady KSA is an independent study app for Saudi driving theory preparation.
+        It is <strong>not</strong> affiliated with the Ministry of Interior, traffic authorities, Absher, or any driving school.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Summary</h2>
+      <ul>
+        <li>No user accounts or sign-in in the app.</li>
+        <li>No in-app advertising SDKs and no sale of personal data.</li>
+        <li>We do not use third-party analytics or crash-reporting SDKs in the app.</li>
+        <li>Study progress and settings are stored on your device.</li>
+        <li>The app downloads published study packs over the internet when you install or update a pack.</li>
+        <li>Optional local study reminders use your device’s notification permission.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Information stored on your device</h2>
+      <p>The app may store the following locally (for example in on-device storage or SQLite):</p>
+      <ul>
+        <li>Language, theme, and display preferences</li>
+        <li>Study progress (answers, bookmarks, streaks, lesson progress, mock exam results)</li>
+        <li>Spaced-repetition scheduling for signs and questions</li>
+        <li>Which study pack version is installed and where it is saved</li>
+        <li>Local reminder schedule and in-app reminder messages you have received</li>
+      </ul>
+      <p>
+        This data is used only to run the app on your phone. It is not uploaded to our servers as part of normal use.
+        Uninstalling the app or using “Reset progress” in Settings removes progress data as described in the app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Network use</h2>
+      <p>When you are online, the app may:</p>
+      <ul>
+        <li>
+          Request a <strong>public catalog</strong> of published study modules from our Supabase project
+          (<code>ehkvuxtnzcpnavxdanar.supabase.co</code>) using a read-only (publishable) API key embedded in the app.
+        </li>
+        <li>
+          <strong>Download</strong> the study pack archive (lessons, signs, questions, and images) from public storage URLs
+          linked to that catalog, then store the pack on your device for offline study.
+        </li>
+        <li>
+          Check network availability (for example before onboarding download) using the device’s network state.
+        </li>
+      </ul>
+      <p>
+        We do not receive your name, phone number, or email through these requests. Standard network providers
+        (your ISP or mobile operator) may process connection metadata according to their own policies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Notifications</h2>
+      <p>
+        If you turn on daily study reminders, the app schedules <strong>local</strong> notifications on your device.
+        Remote push notifications are disabled in our app configuration. You can turn reminders off anytime in Settings
+        or deny notification permission in Android settings.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Children</h2>
+      <p>
+        The app is intended for learners preparing for a driving theory test. We do not knowingly collect personal
+        information from children through accounts (there are no accounts). Parents or guardians should supervise use
+        of network features and device permissions.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Your choices</h2>
+      <ul>
+        <li>Deny or revoke notification permission.</li>
+        <li>Study offline after a pack is installed (except when you choose to refresh or install packs).</li>
+        <li>Reset study progress in Settings.</li>
+        <li>Uninstall the app to remove locally stored data.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Changes</h2>
+      <p>
+        We may update this policy when the app or its data practices change. The “Last updated” date at the top will change.
+        Continued use of the app after an update means you accept the revised policy.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy or the app:
+        <a href="mailto:sumonhossain101322@gmail.com">sumonhossain101322@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>© DriveReady KSA. Independent study tool.</p>
+    </footer>
+  </main>
+</body>
+</html>
